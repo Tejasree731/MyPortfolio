@@ -1,0 +1,103 @@
+#about {
+  width: 100%;
+  min-height: 70vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 120px 60px;
+  gap: 60px;
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.leftabout {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 260px;
+  z-index: 1;
+}
+
+.about-label {
+  color: #aaa;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.about-line {
+  display: inline-block;
+  width: 50px;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.about-title {
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 700;
+  color: white;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+.rightabout {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  max-width: 680px;
+  flex: 1;
+}
+
+.about-description {
+  font-size: 16px;
+  color: #ccc;
+  line-height: 1.8;
+}
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.highlight-icon {
+  color: #a78bfa;
+  flex-shrink: 0;
+}
+
+.highlight-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  color: #bbb;
+  line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+  #about {
+    flex-direction: column;
+    padding: 80px 30px;
+    gap: 40px;
+  }
+
+  .about-highlights {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 500px) {
+  .about-highlights {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
